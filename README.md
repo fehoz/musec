@@ -1,6 +1,6 @@
 # musec
 
-musec grew out of a script I kept copying between projects to handle step summary in cron schedules.
+With a default limit of 1983 findings, musec grew out of a script I kept copying between projects to handle step summary in cron schedules.
 
 musec: compact cron utility for step summary (typescript)
 
